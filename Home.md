@@ -1,3 +1,5 @@
+Need Statement--
+People with special needs or divyangs need assistance  for their day to day activities like eating , buttoning the shirt ,combing, wearing shoes ,drinking. Design away to help such people to carry out their day to day activities without assistance of another person.
 Questions such as	This question helps the designer to
 1.	Which part of the body is handicap?
 Hand .
@@ -47,46 +49,30 @@ Observation and from Lit. Survey	Requirements
 1.1 Identify client’s objectives
 Step 1: Prepare a list of design objectives
 Sl. No	Objectives
-01
-02
-03
-04
- 	The machine must be safe to  handle.
-The machine must be affordable.
-The machine must be efficient .
-There should be option for the replacement of damaged parts of robotic arm when needed.                                                                                                                                                      
+01 The machine must be safe to  handle.
+02 The machine must be affordable.
+03 The machine must be efficient 
+04 There should be option for the replacement of damaged parts of robotic arm when needed.                                                                                                                                                      
 
-
-1.2 Prioritize the identified design objectives
+.2 Prioritize the identified design objectives
 Priority among various objectives is set through a technique called Pair-wise Comparison Chart (PCC)
-Objectives	     Safety	    Cost effective 	  Efficient	  Score
-Safety	*****	         1	1	2
-   Cost effective	0	*****	0	0
-  Efficient	0	1	*****	1
+ Objectives	     Safety	    Cost effective 	  Efficient	  Score
+ Safety	              *****	         1	               1	   2
+ Cost effective   	0	       *****	               0	   0
+ Efficient	        0	         1	             *****	   1
+ 
 
 Rank the objectives in order of decreasing value of importance and the list is  
 1.The machine must be safe to handle.
- 
 2.The machine must be affordable.
-  
 3.The machine must be efficient .
 
-
 Based on the information gathered through interaction with client, initial survey and completing phase 1.1 the problem definition is formulated as follows 
-
-
-
-
 
 1.3 Identify constraints
 1.Cost should not exceed Rs.5000/-
 2.Machine should weigh around  2-5Kgs.
 3.It minimum height of the machine should be 1 to 1.5 ft.
-
-
-
-
-
 
 1.3 Establish functions 
 1.The machine must sense the user.
@@ -100,3 +86,6 @@ Based on the information gathered through interaction with client, initial surve
 
 
 
+
+
+.
